@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons">🛒 Marketplace</a> •
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons">🛒 Marketplace</a> •
   <a href="#-features">✨ Features</a> •
   <a href="#-quick-start">🚀 Quick Start</a> •
   <a href="#-install">📥 Install</a> •
@@ -20,14 +20,14 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons">
-    <img alt="Version" src="https://vsmarketplacebadges.dev/version-short/makindajack.chalii-icons.svg?style=for-the-badge&labelColor=0e0e0f&color=ff6b0d&label=version">
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons">
+    <img alt="Version" src="https://vsmarketplacebadges.dev/version-short/chaliidesigns.chalii-icons.svg?style=for-the-badge&labelColor=0e0e0f&color=ff6b0d&label=version">
   </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons">
-    <img alt="Installs" src="https://vsmarketplacebadges.dev/installs-short/makindajack.chalii-icons.svg?style=for-the-badge&labelColor=0e0e0f&color=ff6b0d&label=installs">
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons">
+    <img alt="Installs" src="https://vsmarketplacebadges.dev/installs-short/chaliidesigns.chalii-icons.svg?style=for-the-badge&labelColor=0e0e0f&color=ff6b0d&label=installs">
   </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons">
-    <img alt="Rating" src="https://vsmarketplacebadges.dev/rating-short/makindajack.chalii-icons.svg?style=for-the-badge&labelColor=0e0e0f&color=ff6b0d&label=rating">
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons">
+    <img alt="Rating" src="https://vsmarketplacebadges.dev/rating-short/chaliidesigns.chalii-icons.svg?style=for-the-badge&labelColor=0e0e0f&color=ff6b0d&label=rating">
   </a>
 </p>
 
@@ -48,7 +48,7 @@
 - 🧩 **Two independent themes per style** - file/folder icons (Explorer, tabs, breadcrumbs) and product icons (Activity Bar, status bar, gutters, panels)
 - 🖥️ **Works across the VS Code family** - VS Code, Insiders, VSCodium, Cursor, Windsurf, Trae, Codespaces, Gitpod, code-server, Theia
 - 🔁 **One manifest, many editors** - the same `scripts/manifest.mjs` generates ports for JetBrains, Neovim, Emacs, Sublime Text and Visual Studio
-- 🌙 **Dark & light variants** of every file icon, colour-tuned to pair with [Chalii Themes](https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes)
+- 🌙 **Dark & light variants** of every file icon, colour-tuned to pair with [Chalii Themes](https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes)
 
 ## ✨ Features
 
@@ -63,7 +63,7 @@
 
 ```sh
 # Install from the Marketplace
-code --install-extension makindajack.chalii-icons
+code --install-extension chaliidesigns.chalii-icons
 ```
 
 Then set both themes in `settings.json` (or use the Command Palette - see [Activate](#-activate)):
@@ -93,10 +93,10 @@ Pick the section that matches your editor.
 
 ```sh
 # Stable
-code --install-extension makindajack.chalii-icons
+code --install-extension chaliidesigns.chalii-icons
 
 # Insiders
-code-insiders --install-extension makindajack.chalii-icons
+code-insiders --install-extension chaliidesigns.chalii-icons
 ```
 
 In Codespaces and `vscode.dev` / `github.dev`, install the same way as desktop VS Code - search and install from the in-browser Extensions view.
@@ -108,7 +108,7 @@ In Codespaces and `vscode.dev` / `github.dev`, install the same way as desktop V
 3. Click **Install**. (Cursor pulls from Open VSX; the listing is mirrored automatically.)
 
 ```sh
-cursor --install-extension makindajack.chalii-icons
+cursor --install-extension chaliidesigns.chalii-icons
 ```
 
 ### Windsurf (Codeium)
@@ -117,7 +117,7 @@ cursor --install-extension makindajack.chalii-icons
 2. Search for `Chalii Icons` and install.
 
 ```sh
-windsurf --install-extension makindajack.chalii-icons
+windsurf --install-extension chaliidesigns.chalii-icons
 ```
 
 ### Trae (ByteDance)
@@ -132,7 +132,7 @@ If the listing isn't available yet, use the [manual `.vsix` install](#manual-ins
 VSCodium uses the [Open VSX Registry](https://open-vsx.org).
 
 ```sh
-codium --install-extension makindajack.chalii-icons
+codium --install-extension chaliidesigns.chalii-icons
 ```
 
 Or search in the Extensions view, or install from a `.vsix` below.
@@ -143,7 +143,7 @@ These editors also use Open VSX. Install via the in-app Extensions view, or:
 
 ```sh
 # code-server
-code-server --install-extension makindajack.chalii-icons
+code-server --install-extension chaliidesigns.chalii-icons
 ```
 
 If your code-server instance points at a different gallery, set this before launching it:
@@ -208,7 +208,7 @@ Or set it directly in `settings.json`:
 
 ### Pair with Chalii Themes
 
-These icons are colour-tuned to match the [Chalii Themes](https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes) colour set:
+These icons are colour-tuned to match the [Chalii Themes](https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes) colour set:
 
 ```jsonc
 {
@@ -313,7 +313,7 @@ Details: [docs/overview/publishing.md](docs/overview/publishing.md) · [docs/ove
 - [Report an issue](https://github.com/chaliidesigns/chalii-icons/issues)
 - [Roadmap](docs/overview/roadmap.md)
 - [Contributing & build docs](docs/README.dev.md)
-- [Companion colour theme: Chalii Themes](https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes)
+- [Companion colour theme: Chalii Themes](https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes)
 
 ## 📄 License
 
@@ -323,10 +323,10 @@ MIT - see [LICENSE.md](LICENSE.md)
 
 **Chalii Designs** - design & engineering studio by Chalii wa UX/UI - [@chaliiwaui](https://github.com/chaliiwaui)
 
-- 📧 Email: me@makindajackson.com
-- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/makindajack)
-- 🎨 Dribbble: [@makindajack](https://dribbble.com/makindajack)
-- 🐦 Twitter: [@makindajack](https://twitter.com/makindajack)
+- 📧 Email: me@chaliidesigns.com
+- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/chaliidesigns)
+- 🎨 Dribbble: [@chaliidesigns](https://dribbble.com/chaliidesigns)
+- 🐦 X: [@chaliidesigns](https://x.com/chaliidesigns)
 
 ---
 

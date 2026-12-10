@@ -4,6 +4,10 @@ All notable changes to **Makinda Icons** will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Moved to the new **`chaliidesigns`** Marketplace and Open VSX publisher. The extension ID is now `chaliidesigns.chalii-icons`. If you installed `makindajack.chalii-icons` or `makindajack.makinda-icons`, install the new one and uninstall the old one.
+
 ### Added
 
 - 76 more product icons, so VS Code no longer mixes its default icons into the themes: the 24 symbol icons used in autocomplete and the outline, debug breakpoints and stack frames, testing and notebook icons, find and replace options, source control actions, layout and split icons, small arrows, the list and tree view toggles and the remote explorer icon. Every style now has 218 product icons.

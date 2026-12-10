@@ -5,7 +5,7 @@
 
     <description><![CDATA[
         Beautiful, consistent file icons for the IntelliJ Platform — the same icon set
-        as the <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons">Chalii Icons VS Code extension</a>.<br/><br/>
+        as the <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons">Chalii Icons VS Code extension</a>.<br/><br/>
         <b>102 file icons</b> — Solid style, auto-adapts to light and dark IDE themes.<br/><br/>
         Covers: JavaScript · TypeScript · Python · Rust · Go · Java · PHP · C/C++ ·
         Ruby · Vue · Svelte · Astro · Dart · SQL · TOML · Shell scripts (bash, zsh, fish,
