@@ -182,7 +182,7 @@ fs.writeFileSync(path.join(pkgRoot, `${PKG_NAME}.imagemanifest`), imageManifestX
 const vsixManifest = `<?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
     <Metadata>
-        <Identity Id="${pkgJson.publisher}.${PKG_NAME}" Version="${PKG_VERSION}" Language="en-US" Publisher="Makinda Jackson" />
+        <Identity Id="${pkgJson.publisher}.${PKG_NAME}" Version="${PKG_VERSION}" Language="en-US" Publisher="Chalii Designs" />
         <DisplayName>Chalii Icons</DisplayName>
         <Description xml:space="preserve">File icons for Visual Studio — same icon set as the Chalii Icons VS Code extension. ${renderedIcons} file icons via the Image Service.</Description>
         <MoreInfo>https://github.com/chaliidesigns/chalii-icons</MoreInfo>

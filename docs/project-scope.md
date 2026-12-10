@@ -6,7 +6,7 @@ This document defines **what we're building, why, and how we work on it**. It is
 
 ## 1. What this project is
 
-`chalii-icons` is a single VS Code extension that ships **multiple icon themes** by Makinda Jackson.
+`chalii-icons` is a single VS Code extension that ships **multiple icon themes** by Chalii Designs.
 
 Each upstream drawing style becomes a separate, user-selectable theme. Each style covers **both** kinds of VS Code iconography:
 
@@ -18,7 +18,7 @@ So a user can, for example, pick _Chalii Icons (Solid)_ for files and _Chalii Pr
 ## 2. Why
 
 - One coherent visual language across **the entire VS Code surface** — file icons and product icons sharing one visual family.
-- A personal brand artifact for Makinda Jackson's portfolio.
+- A brand artifact for the Chalii Designs portfolio.
 - A practical, license-respecting reuse of an asset library I already own (the upstream icon library).
 
 ## 3. Scope
@@ -132,7 +132,7 @@ Before publishing a style:
 
 ## 9. Licensing
 
-- Code (manifest, build, theme JSONs): owned by Makinda Jackson — license TBD before v1.
+- Code (manifest, build, theme JSONs): owned by Chalii Designs — license TBD before v1.
 - Icon assets: derived from the upstream icon library under Chalii's personal license. Forks must obtain their own license to the upstream library. See [LICENSE.md](../../LICENSE.md).
 - Brand-mark icons (GitHub, Figma, etc.) used under nominative fair use to identify file types.
 

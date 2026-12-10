@@ -1,6 +1,6 @@
 # chalii-icons
 
-Multi-style icon themes for Visual Studio Code by Makinda Jackson, tuned for the Chalii brand. Covers both file/folder icons and product (UI) icons.
+Multi-style icon themes for Visual Studio Code by Chalii Designs, tuned for the Chalii brand. Covers both file/folder icons and product (UI) icons.
 
 ## Status
 

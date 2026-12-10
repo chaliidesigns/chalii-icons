@@ -150,7 +150,7 @@ const pkgJson = JSON.parse(fs.readFileSync(path.join(repoRoot, "package.json"), 
 const pluginXml = `<idea-plugin>
     <id>com.chalii.icons</id>
     <name>Chalii Icons</name>
-    <vendor email="hello@makinda.dev" url="https://github.com/chaliidesigns/chalii-icons">Makinda Jackson</vendor>
+    <vendor url="https://github.com/chaliidesigns/chalii-icons">Chalii Designs</vendor>
 
     <description><![CDATA[
         File icons for the IntelliJ Platform — tuned for the Chalii brand, tuned for the Chalii brand.<br/>

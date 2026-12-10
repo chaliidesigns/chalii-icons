@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
     <Metadata>
-        <Identity Id="chaliidesigns.ChaliiIcons" Version="1.2.1" Language="en-US" Publisher="Makinda Jackson" />
+        <Identity Id="chaliidesigns.ChaliiIcons" Version="1.2.1" Language="en-US" Publisher="Chalii Designs" />
         <DisplayName>Chalii Icons</DisplayName>
         <Description xml:space="preserve">File icons for Visual Studio — same icon set as the Chalii Icons VS Code extension. 0 file icons via the Image Service.</Description>
         <MoreInfo>https://github.com/chaliidesigns/chalii-icons</MoreInfo>

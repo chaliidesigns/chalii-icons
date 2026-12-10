@@ -321,12 +321,7 @@ MIT - see [LICENSE.md](LICENSE.md)
 
 ## 👤 Author
 
-**Chalii Designs** - design & engineering studio by Chalii wa UX/UI - [@chaliiwaui](https://github.com/chaliiwaui)
-
-- 📧 Email: me@chaliidesigns.com
-- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/chaliidesigns)
-- 🎨 Dribbble: [@chaliidesigns](https://dribbble.com/chaliidesigns)
-- 🐦 X: [@chaliidesigns](https://x.com/chaliidesigns)
+Chalii wa UI - [@chaliiwaui](https://github.com/chaliiwaui)
 
 ---
 
