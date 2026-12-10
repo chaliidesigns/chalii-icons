@@ -56,7 +56,7 @@ Not work-in-progress — listed for visibility. Each needs accounts, tokens, Win
 
 | Action                                    | Blocker                                                                                            |
 | ----------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Publish to **VS Code Marketplace**        | Azure DevOps PAT for ` chaliidesigns` publisher · `vsce publish`                                      |
+| Publish to **VS Code Marketplace**        | Azure DevOps PAT for `chaliidesigns` publisher · `vsce publish`                                      |
 | Mirror to **Open VSX**                    | open-vsx.org token · `ovsx publish` (unlocks VSCodium / Cursor / Windsurf / Trae / Gitpod / Theia) |
 | Tag `v1.0.x` **GitHub release**           | Run `gh release create` locally with `.vsix` attached                                              |
 | Publish to **JetBrains Marketplace**      | `PUBLISH_TOKEN` from <https://plugins.jetbrains.com/author/me/tokens>                              |

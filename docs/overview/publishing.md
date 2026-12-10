@@ -203,7 +203,7 @@ Subsequent releases are picked up automatically from new git tags on the mirror 
 
 Cannot be automated. For each release:
 
-1. Go to <https://marketplace.visualstudio.com/chaliidesigns>.
+1. Go to <https://marketplace.visualstudio.com/manage/publishers/chaliidesigns>.
 2. Find **Chalii Icons** → **Edit** → **New version**.
 3. Drag `packages/visualstudio/chalii-icons.vsix` into the upload field.
 4. Save. Microsoft scans the package (~5 min) and goes live.
