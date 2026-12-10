@@ -74,7 +74,7 @@ A style is "shipped" when:
 
 | Where                   | Convention                                                |
 | ----------------------- | --------------------------------------------------------- |
-| Repo / extension id     | `makindajack.chalii-icons`                               |
+| Repo / extension id     | `chaliidesigns.chalii-icons`                               |
 | File icon theme id      | `chalii-file-icons-<style>` (e.g. `…-solid`)             |
 | Product icon theme id   | `chalii-product-icons-<style>`                           |
 | Display label (file)    | `Chalii Icons (Solid)` / `(Duotone)` / …                 |

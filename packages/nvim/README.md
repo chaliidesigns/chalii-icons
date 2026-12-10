@@ -93,5 +93,5 @@ Re-run `npm run build:nvim` from the repo root after editing the manifest.
 [MIT](../../LICENSE.md) — same as the rest of the Chalii Icons monorepo.
 
 [devicons]: https://github.com/nvim-tree/nvim-web-devicons
-[vscode]: https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons
+[vscode]: https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons
 [nerdfont]: https://www.nerdfonts.com

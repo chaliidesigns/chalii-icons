@@ -154,7 +154,7 @@ const pluginXml = `<idea-plugin>
 
     <description><![CDATA[
         File icons for the IntelliJ Platform — tuned for the Chalii brand, tuned for the Chalii brand.<br/>
-        Same icon set as the <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons">Chalii Icons VS Code extension</a>.<br/><br/>
+        Same icon set as the <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons">Chalii Icons VS Code extension</a>.<br/><br/>
         Currently shipping the <b>Solid</b> style (${copied} file icons). Auto-adapts to light/dark themes.
     ]]></description>
 

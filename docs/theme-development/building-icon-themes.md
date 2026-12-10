@@ -55,7 +55,7 @@ chalii-icons/
 {
   "name": "chalii-icons",
   "displayName": "Chalii Icons",
-  "publisher": "makindajack",
+  "publisher": "chaliidesigns",
   "version": "0.0.1",
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Themes"],
@@ -88,7 +88,7 @@ chalii-icons/
 ## 7. Publishing
 
 ```sh
-vsce login makindajack
+vsce login chaliidesigns
 vsce publish
 ```
 

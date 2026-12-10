@@ -82,5 +82,5 @@ or glyph table.
 [MIT](../../LICENSE.md) — same as the rest of the Chalii Icons monorepo.
 
 [nerd-icons]: https://github.com/rainforest-cafe/nerd-icons.el
-[vscode]: https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons
+[vscode]: https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons
 [nerdfont]: https://www.nerdfonts.com

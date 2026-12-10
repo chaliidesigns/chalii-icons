@@ -59,7 +59,7 @@ Store these credentials somewhere safe (1Password, macOS Keychain, etc.). Never 
 | `JETBRAINS_TOKEN` | <https://plugins.jetbrains.com/author/me/tokens> · scope `Plugin upload`                                                      | `./gradlew publishPlugin`     |
 | `gh` CLI auth     | `gh auth login`                                                                                                               | `gh release create`, fork PRs |
 
-`vsce` already remembers the publisher PAT after first `vsce login makindajack`. The others are passed as env vars per-command.
+`vsce` already remembers the publisher PAT after first `vsce login chaliidesigns`. The others are passed as env vars per-command.
 
 ---
 
@@ -147,7 +147,7 @@ Package Control fetches whole repos at git tags — it can't read a subdirectory
 npx --yes @vscode/vsce publish --packagePath "chalii-icons-$NEW.vsix"
 ```
 
-Live within ~5 minutes at <https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons>.
+Live within ~5 minutes at <https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons>.
 
 ### 9. Publish: Open VSX
 
@@ -157,7 +157,7 @@ OVSX_PAT="$OPEN_VSX_TOKEN" npx --yes ovsx publish "chalii-icons-$NEW.vsix"
 
 Live within seconds at <https://open-vsx.org/extension/chaliidesigns/chalii-icons>. Unlocks VSCodium, Cursor, Windsurf, Trae, Gitpod, Theia, code-server.
 
-> **First-time only:** run `OVSX_PAT="…" npx ovsx create-namespace makindajack` once before the first publish.
+> **First-time only:** run `OVSX_PAT="…" npx ovsx create-namespace chaliidesigns` once before the first publish.
 
 ### 10. Publish: JetBrains Marketplace
 
@@ -203,7 +203,7 @@ Subsequent releases are picked up automatically from new git tags on the mirror 
 
 Cannot be automated. For each release:
 
-1. Go to <https://marketplace.visualstudio.com/manage/publishers/makindajack>.
+1. Go to <https://marketplace.visualstudio.com/chaliidesigns>.
 2. Find **Chalii Icons** → **Edit** → **New version**.
 3. Drag `packages/visualstudio/chalii-icons.vsix` into the upload field.
 4. Save. Microsoft scans the package (~5 min) and goes live.
@@ -223,7 +223,7 @@ NEW=1.0.13   # whatever you just released
 curl -s -X POST "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery" \
   -H "Accept: application/json;api-version=3.0-preview.1" \
   -H "Content-Type: application/json" \
-  -d '{"filters":[{"criteria":[{"filterType":7,"value":"makindajack.chalii-icons"}]}],"flags":914}' \
+  -d '{"filters":[{"criteria":[{"filterType":7,"value":"chaliidesigns.chalii-icons"}]}],"flags":914}' \
   | python3 -c "import sys,json; print('vsce:', json.load(sys.stdin)['results'][0]['extensions'][0]['versions'][0]['version'])"
 
 # Open VSX
@@ -241,7 +241,7 @@ curl -s "https://plugins.jetbrains.com/plugin/chalii-icons" | grep -o "Version $
 | Problem                                    | Fix                                                                               |
 | ------------------------------------------ | --------------------------------------------------------------------------------- |
 | `vsce publish` says version already exists | Bump again — marketplaces never accept overwrites                                 |
-| `ovsx publish` returns "Unknown publisher" | First-time only: `OVSX_PAT=… npx ovsx create-namespace makindajack`               |
+| `ovsx publish` returns "Unknown publisher" | First-time only: `OVSX_PAT=… npx ovsx create-namespace chaliidesigns`               |
 | JetBrains plugin page 404 after publish    | Moderation queue. Check status at <https://plugins.jetbrains.com/author/me>       |
 | Need to unpublish a broken release         | All three marketplaces support it via their dashboards. Open VSX is fastest.      |
 | MELPA build broken                         | Watch <https://melpa.org/packages/chalii-icons-badge.svg> — turns red on failure |

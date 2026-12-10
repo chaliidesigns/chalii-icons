@@ -8,8 +8,8 @@ In practice that means **every editor in the VS Code family** — the original M
 
 | Editor                                 | File icons | Product icons | Install method                                                                          |
 | -------------------------------------- | :--------: | :-----------: | --------------------------------------------------------------------------------------- |
-| **Visual Studio Code**                 |     ✅     |      ✅       | VS Code Marketplace · `code --install-extension makindajack.chalii-icons`              |
-| **VS Code Insiders**                   |     ✅     |      ✅       | VS Code Marketplace · `code-insiders --install-extension makindajack.chalii-icons`     |
+| **Visual Studio Code**                 |     ✅     |      ✅       | VS Code Marketplace · `code --install-extension chaliidesigns.chalii-icons`              |
+| **VS Code Insiders**                   |     ✅     |      ✅       | VS Code Marketplace · `code-insiders --install-extension chaliidesigns.chalii-icons`     |
 | **VSCodium**                           |     ✅     |      ✅       | [Open VSX Registry](https://open-vsx.org) · `codium --install-extension …` · or `.vsix` |
 | **Cursor**                             |     ✅     |      ✅       | Built-in Extensions view (uses Open VSX) · or `cursor --install-extension …`            |
 | **Windsurf** (Codeium)                 |     ✅     |      ✅       | Built-in Extensions view · or `windsurf --install-extension …`                          |
