@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to **Makinda Icons** will be documented in this file.
+All notable changes to **Chalii Icons** will be documented in this file.
 
 ## [Unreleased]
 
@@ -28,13 +28,13 @@ All notable changes to **Makinda Icons** will be documented in this file.
 ### Added
 
 - **Six new theme variants.** The build pipeline now emits seven complete styles, each a fully separate icon theme + product icon theme in the VS Code theme picker:
-  - Makinda Icons (Solid) — original.
-  - Makinda Icons (Duotone) — new in v1.1.0.
-  - Makinda Icons (Twotone) — new in v1.1.0.
-  - Makinda Icons (Stroke) — new in v1.1.0.
-  - Makinda Icons (Bulk) — new in v1.1.0.
-  - Makinda Icons (Sharp Solid) — new in v1.1.0.
-  - Makinda Icons (Sharp Stroke) — new in v1.1.0.
+  - Chalii Icons (Solid) — original.
+  - Chalii Icons (Duotone) — new in v1.1.0.
+  - Chalii Icons (Twotone) — new in v1.1.0.
+  - Chalii Icons (Stroke) — new in v1.1.0.
+  - Chalii Icons (Bulk) — new in v1.1.0.
+  - Chalii Icons (Sharp Solid) — new in v1.1.0.
+  - Chalii Icons (Sharp Stroke) — new in v1.1.0.
 - All new variants are sourced from the same upstream icon library via [`scripts/manifest.mjs`](scripts/manifest.mjs); enable additional styles by toggling `enabled: true` in [`scripts/styles.mjs`](scripts/styles.mjs) and running `npm run build`.
 
 ### Changed
@@ -73,9 +73,9 @@ All notable changes to **Makinda Icons** will be documented in this file.
 
 ### Changed
 
-- **Shared glyph table.** Extracted the Nerd Font codepoint + Makinda palette table from `scripts/build-nvim.mjs` into [`scripts/nerd-font-glyphs.mjs`](scripts/nerd-font-glyphs.mjs) so the Neovim and Emacs builds stay in lock-step. No behavioral change in the Neovim output.
+- **Shared glyph table.** Extracted the Nerd Font codepoint + Chalii palette table from `scripts/build-nvim.mjs` into [`scripts/nerd-font-glyphs.mjs`](scripts/nerd-font-glyphs.mjs) so the Neovim and Emacs builds stay in lock-step. No behavioral change in the Neovim output.
 
-- **Phase 3 — Neovim emitter.** New build script [`scripts/build-nvim.mjs`](scripts/build-nvim.mjs) reads the manifest and generates a `nvim-web-devicons` overlay plugin under [`packages/nvim/`](packages/nvim/) (`lua/makinda-icons/init.lua` + `icons.lua`). Maps 55 Makinda file icons to Nerd Font codepoints + Makinda palette colors, covering 127 extensions and 56 exact filenames with zero gaps. Install via `lazy.nvim` / `packer` and call `require("makinda-icons").setup()`. See [`packages/nvim/README.md`](packages/nvim/README.md).
+- **Phase 3 — Neovim emitter.** New build script [`scripts/build-nvim.mjs`](scripts/build-nvim.mjs) reads the manifest and generates a `nvim-web-devicons` overlay plugin under [`packages/nvim/`](packages/nvim/) (`lua/makinda-icons/init.lua` + `icons.lua`). Maps 55 Makinda file icons to Nerd Font codepoints + Chalii palette colors, covering 127 extensions and 56 exact filenames with zero gaps. Install via `lazy.nvim` / `packer` and call `require("makinda-icons").setup()`. See [`packages/nvim/README.md`](packages/nvim/README.md).
 - New npm scripts: `build:nvim` and an updated `build:all` that now chains VS Code → JetBrains → Neovim.
 
 ## [1.0.11] — 2026-05-06
@@ -124,7 +124,7 @@ All notable changes to **Makinda Icons** will be documented in this file.
 ### Notes
 
 - Product icons already adapt automatically (since 1.0.3) via `fill="currentColor"`. They inherit whatever foreground color the active color theme defines.
-- Light/dark fills are taken from the [makinda-themes](https://github.com/chaliidesigns/chalii-themes) palette: `fg.default` for each variant.
+- Light/dark fills are taken from the [chalii-themes](https://github.com/chaliidesigns/chalii-themes) palette: `fg.default` for each variant.
 
 ## [1.0.6] — 2026-05-06
 
@@ -138,14 +138,14 @@ All notable changes to **Makinda Icons** will be documented in this file.
 ### Changed
 
 - Marketplace tile now uses the dark brand logo (`images/icon-dark.png`) — interim asset until a custom icon-pack logo is designed.
-- Wording: "drawn from the upstream library" → **"tuned for the Makinda brand"** across the README, package description, and dev docs.
+- Wording: "drawn from the upstream library" → **"tuned for the Chalii brand"** across the README, package description, and dev docs.
 
 ## [1.0.4] — 2026-05-06
 
 ### Added
 
-- Brand identity from [makinda-themes](https://github.com/chaliidesigns/chalii-themes): logo (`images/icon.png`) is now the Marketplace icon, and the README ships a centered logo banner with version / downloads / rating badges in brand orange (`#ff6b0d`).
-- `galleryBanner` set to `#0e0e0f` (Makinda Dark editor background) so the Marketplace header matches the brand.
+- Brand identity from [chalii-themes](https://github.com/chaliidesigns/chalii-themes): logo (`images/icon.png`) is now the Marketplace icon, and the README ships a centered logo banner with version / downloads / rating badges in brand orange (`#ff6b0d`).
+- `galleryBanner` set to `#0e0e0f` (Chalii Dark editor background) so the Marketplace header matches the brand.
 
 ## [1.0.3] — 2026-05-06
 
@@ -166,20 +166,20 @@ First public release.
 ### Added
 
 - Multi-style icon-theme architecture, with **Solid** as the launch style.
-- File icon theme: `Makinda Icons (Solid)` — covers 124 starter file/folder bindings.
-- Product icon theme: `Makinda Product Icons (Solid)` — overrides the codicon set used in the Activity Bar, status bar, gutters, and panels.
+- File icon theme: `Chalii Icons (Solid)` — covers 124 starter file/folder bindings.
+- Product icon theme: `Chalii Product Icons (Solid)` — overrides the codicon set used in the Activity Bar, status bar, gutters, and panels.
 - Build pipeline: single manifest in [`scripts/manifest.mjs`](scripts/manifest.mjs) → per-style icon folders + theme JSONs via [`scripts/build.mjs`](scripts/build.mjs).
 - Documentation set in [`docs/`](docs/) covering project scope, the build pipeline, supported IDEs, and a public roadmap.
 
 ### Notes
 
 - Other upstream styles (Duotone, Twotone, Stroke, Bulk, Sharp Solid, Sharp Stroke) are scaffolded but disabled until later phases. See [`docs/project-scope.md`](docs/project-scope.md).
-- Companion color theme: [makinda-themes](https://github.com/chaliidesigns/chalii-themes).
+- Companion color theme: [chalii-themes](https://github.com/chaliidesigns/chalii-themes).
 
 ## [Unreleased]
 
 ### Changed
-- Rebranded from **Makinda Icons** to **Chalii Icons**: display names, theme/scheme names, file names and package identifiers now use "Chalii". Entries below this one keep the historical names.
+- Rebranded to **Chalii Icons**: display names, theme/scheme names, file names and package identifiers now use "Chalii". Older entries may mention the previous extension IDs.
 
 - Refactored to multi-style architecture: each upstream style ships as its own theme variant.
 - Added [`docs/project-scope.md`](docs/project-scope.md) defining phases, naming, and workflow.

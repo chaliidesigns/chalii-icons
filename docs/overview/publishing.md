@@ -54,7 +54,7 @@ Store these credentials somewhere safe (1Password, macOS Keychain, etc.). Never 
 
 | Env var           | Where to get it                                                                                                               | Used by                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
-| `VSCE_PAT`        | <https://dev.azure.com/makindajack/_usersSettings/tokens> · scope `Marketplace (Manage)` · org `All accessible organizations` | `vsce publish`                |
+| `VSCE_PAT`        | <https://dev.azure.com> · scope `Marketplace (Manage)` · org `All accessible organizations` | `vsce publish`                |
 | `OPEN_VSX_TOKEN`  | <https://open-vsx.org/user-settings/tokens> · click `Generate New Token`                                                      | `ovsx publish`                |
 | `JETBRAINS_TOKEN` | <https://plugins.jetbrains.com/author/me/tokens> · scope `Plugin upload`                                                      | `./gradlew publishPlugin`     |
 | `gh` CLI auth     | `gh auth login`                                                                                                               | `gh release create`, fork PRs |

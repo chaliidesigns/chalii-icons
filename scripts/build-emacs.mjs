@@ -88,11 +88,11 @@ const filenameEntries = Object.keys(byFilename)
 
 const elisp = `;;; chalii-icons.el --- Chalii file icons for Emacs -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2026 Makinda Jackson
+;; Copyright (C) 2026 Chalii Designs
 
-;; Author: Makinda Jackson <hello@makinda.dev>
+;; Author: Chalii Designs
 ;; Assisted-by: Claude:claude-opus-4-7
-;; Maintainer: Makinda Jackson <hello@makinda.dev>
+;; Maintainer: Chalii Designs
 ;; URL: https://github.com/chaliidesigns/chalii-icons
 ;; Version: ${pkgJson.version}
 ;; Package-Requires: ((emacs "27.1") (nerd-icons "0.1.0"))
