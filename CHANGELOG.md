@@ -6,6 +6,7 @@ All notable changes to **Makinda Icons** will be documented in this file.
 
 ### Changed
 
+- Shorter Marketplace description and more search keywords.
 - Moved to the new **`chaliidesigns`** Marketplace and Open VSX publisher. The extension ID is now `chaliidesigns.chalii-icons`. If you installed `makindajack.chalii-icons` or `makindajack.makinda-icons`, install the new one and uninstall the old one.
 
 ### Added
